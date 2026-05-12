@@ -38,3 +38,6 @@ Vídeo demo con los leds y pulsador: https://youtu.be/opwrNil0ub8
 **Esquema:**
 
 ![](https://github.com/Democrito/Control_porton_de_garaje/blob/main/Scheme.png)
+
+Tanto si usas relés mecánicos como relés electrónicos (de estado sólido) es imperativo añadir un filtro Snubber en paralelo a los contactos que abrirán y cerrarán el circuito. No hacerlo acortará la vida de los contactos de los relés de forma dramática. Esto es especialmente importante cuando estamos manejando cargas inductivas. Hoy en día, muchos de los relés de estado sólido ya llevan integrado un filtro Snubber en su interior. Mira el datasheet para comprobar este dato.
+
