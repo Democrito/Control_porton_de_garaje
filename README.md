@@ -4,9 +4,7 @@
        
 Se trata de controlar un portón de garaje, en mi caso lleva un motor monofásico de corriente alterna con condensador, de 250V.
     
-A través de un mando a distancia se activará un relé que permanecerá activado tanto tiempo como lo estemos apretando desde el mando.
-Entonces este relé se comportará como un pulsador a distancia. Esta entrada es el pin D2 de un Arduino UNO/Nano y en el programa
-se llama "pulsador". Durante la creación de este programa he usado un pulsador, pero la conexión final será un relé del mando receptor.
+A través de un mando a distancia se activará un relé, entonces este relé se comportará como un pulsador a distancia. Esta entrada es el pin D2 de un Arduino UNO/Nano y en el programa se llama "pulsador". Durante la creación de este programa he usado un pulsador, pero la conexión final será un relé del mando a distancia del receptor.
 
 Tiene dos salidas "ledA" (pin A0) y "ledB" (pin A1), son las salidas que activarán dos relés, pero durante la programación
 de las secuencias he utilizado dos leds. Los relés son los que controlarán el motor monofásico de corriente alterna, que lo hará girar
