@@ -11,6 +11,8 @@ de las secuencias he utilizado dos leds. Los relés son los que controlarán el 
 en un sentido o en el otro (dependiendo si se activa ledA o ledB) durante un tiempo determinado. Aquí el tiempo es de 10 segundos
 pero en la vida real ha de ser muchos más segundos. Es decir, lo que realmente tarde en cerrar y abrir el portón más unos segundos más porque hay que tener presente que puede haber días más ventosos de la cuenta donde el portón puede tardar más de la cuenta en cerrar como en abrir. En las temporizaciones siempre cúrate en salud añadiendo más tiempo de la cuenta y no te preocupes por los motores porque están preparados para este tipo de situaciones (que ya esté cerrado o abierto y el motor siga en marcha un tiempo más).
 
+Algo a tener presente es que los microcontroladores al ponerse en marcha de forma muy breve puede poner algunos pines a '1' hasta arrancar el programa. Para evitar esto he usado como salida los pines con capacidad de lectura analógico (y son pines que pueden ser configurados también como digitales como entrada o salida), que por lo general, no suelen tener ese comportamiento, al menos con los Arduinos Uno/Nano.
+
 **Funcionamiento del programa:**
 
 La premisa es que sólo se puede encender uno de los dos leds, nunca ambos.
