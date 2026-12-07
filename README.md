@@ -9,7 +9,7 @@ A través de un mando a distancia se activará un relé, entonces este relé se 
 Tiene dos salidas "ledA" (pin A0) y "ledB" (pin A1), son las salidas que activarán dos relés, pero durante la programación
 de las secuencias he utilizado dos leds. Los relés son los que controlarán el motor monofásico de corriente alterna, que lo hará girar
 en un sentido o en el otro (dependiendo si se activa ledA o ledB) durante un tiempo determinado. Aquí el tiempo es de 10 segundos
-pero en la vida real ha de ser muchos más segundos.
+pero en la vida real ha de ser muchos más segundos. Es decir, lo que realmente tarde en cerrar y abrir el portón más unos segundos más porque hay que tener presente que puede haber días más ventosos de la cuenta donde el portón puede tardar más de la cuenta en cerrar como en abrir. En las temporizaciones siempre cúrate en salud añadiendo más tiempo de la cuenta y no te preocupes por los motores porque están preparados para este tipo de situaciones (que ya esté cerrado o abierto y el motor siga en marcha un tiempo más).
 
 **Funcionamiento del programa:**
 
